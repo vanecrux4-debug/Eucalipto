@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planta de Eucalipto</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf4e8;
+            margin: 0;
+            color: #294536;
+        }
+
+        header {
+            background-color: #527d61;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #365c45;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+        }
+
+        section {
+            background-color: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #527d61;
+        }
+
+        img {
+            width: 80%;
+            max-width: 450px;
+            display: block;
+            margin: 15px auto;
+            border-radius: 12px;
+        }
+
+        footer {
+            background-color: #365c45;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌿 La planta de Eucalipto 🌿</h1>
+    <p>Conoce sus características, usos y beneficios.</p>
+</header>
+
+<nav>
+    <a href="#descripcion">Descripción</a>
+    <a href="#caracteristicas">Características</a>
+    <a href="#usos">Usos</a>
+    <a href="#cuidados">Cuidados</a>
+</nav>
+
+<section id="descripcion">
+    <h2>¿Qué es el eucalipto?</h2>
+    <p>
+        El eucalipto es un árbol originario de Australia.
+        Es conocido por su agradable aroma y sus hojas
+        que contienen aceites esenciales.
+    </p>
+    <img src="eucalipto.jpg" alt="Árbol de eucalipto">
+</section>
+
+<section id="caracteristicas">
+    <h2>Características</h2>
+    <ul>
+        <li>Puede alcanzar grandes alturas.</li>
+        <li>Tiene hojas aromáticas.</li>
+        <li>Su tronco puede tener una corteza que se desprende.</li>
+        <li>Sus hojas son de color verde.</li>
+        <li>Crece en diferentes tipos de clima.</li>
+    </ul>
+</section>
+
+<section id="usos">
+    <h2>Usos y propiedades</h2>
+    <p>
+        El eucalipto se utiliza tradicionalmente por su aroma.
+        Sus hojas contienen aceites esenciales que se emplean
+        en productos aromáticos y algunos preparados medicinales.
+    </p>
+    <ul>
+        <li>Elaboración de aceites esenciales.</li>
+        <li>Productos aromáticos.</li>
+        <li>Uso tradicional en preparados para la congestión.</li>
+        <li>Elaboración de papel y madera.</li>
+    </ul>
+    <p><strong>Importante:</strong> No se deben ingerir sus hojas
+    ni sus aceites esenciales sin orientación profesional,
+    ya que pueden ser tóxicos.</p>
+</section>
+
+<section id="cuidados">
+    <h2>Cuidados del eucalipto</h2>
+    <ul>
+        <li>Necesita luz solar.</li>
+        <li>Requiere espacio para crecer.</li>
+        <li>Prefiere suelos con buen drenaje.</li>
+        <li>Necesita agua durante su crecimiento.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Importancia de la planta</h2>
+    <p>
+        El eucalipto es importante por sus usos industriales,
+        aromáticos y tradicionales. También proporciona refugio
+        a algunos animales.
+    </p>
+</section>
+
+<footer>
+    <p>Proyecto escolar: La planta de Eucalipto 🌿</p>
+</footer>
+
+</body>
+</html>
