@@ -1,3 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Planta medicinal: Eucalipto</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf4e8;
+    color: #294536;
+    margin: 0;
+    padding: 20px;
+}
+header {
+    background: #47785b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 15px;
+}
+main {
+    background: white;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 15px;
+}
+h2 {
+    color: #47785b;
+    border-bottom: 2px solid #b4d2b7;
+    padding-bottom: 8px;
+}
+img {
+    width: 90%;
+    max-width: 700px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+p, li {
+    font-size: 17px;
+    line-height: 1.7;
+}
+footer {
+    background: #47785b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🌿 EL EUCALIPTO 🌿</h1>
+<p>Planta medicinal y sus propiedades</p>
+</header>
+
+<main>
+
+<h2>¿Qué es el eucalipto?</h2>
+<p>
+El eucalipto es un árbol originario de Australia.
+Es conocido por su aroma fresco y sus hojas verdes.
+Su nombre científico es Eucalyptus globulus y
+se utiliza tradicionalmente en productos medicinales.
+</p>
+
+<h2>Fotografía real del eucalipto</h2>
+
+<img
+src="https://upload.wikimedia.org/wikipedia/commons/2/25/Starr_050125-3235_Eucalyptus_globulus.jpg"
+alt="Fotografía real de hojas de Eucalyptus globulus"
+>
+
+<p style="text-align:center;">
+Hojas naturales de Eucalyptus globulus.
+</p>
+
+<h2>Características</h2>
+<ul>
+<li>Es un árbol de gran tamaño.</li>
+<li>Sus hojas son verdes y aromáticas.</li>
+<li>Contiene aceites esenciales.</li>
+<li>Su corteza puede desprenderse en algunas especies.</li>
+<li>Existen diferentes especies de eucalipto.</li>
+</ul>
+
+<h2>Propiedades medicinales</h2>
+<p>
+Sus hojas contienen compuestos aromáticos,
+entre ellos el eucaliptol o cineol.
+Este componente se utiliza en algunos productos
+destinados al cuidado de las vías respiratorias.
+</p>
+
+<h2>Beneficios y usos tradicionales</h2>
+<ul>
+<li>Se utiliza en productos para aliviar la congestión nasal.</li>
+<li>Se emplea en preparados aromáticos.</li>
+<li>Se utiliza en productos para el cuidado personal.</li>
+<li>Es conocido por su aroma refrescante.</li>
+</ul>
+
+<h2>Productos elaborados con eucalipto</h2>
+<ul>
+<li>Jabones aromáticos.</li>
+<li>Champús.</li>
+<li>Ungüentos comerciales.</li>
+<li>Productos de higiene.</li>
+<li>Aceites esenciales.</li>
+</ul>
+
+<h2>Cuidados de la planta</h2>
+<ul>
+<li>Necesita luz solar.</li>
+<li>Prefiere suelos con buen drenaje.</li>
+<li>Requiere espacio para crecer.</li>
+<li>Necesita agua durante su desarrollo.</li>
+</ul>
+
+<h2>Importancia del eucalipto</h2>
+<p>
+El eucalipto es una planta importante por sus
+usos tradicionales, industriales y ambientales.
+Sus hojas se aprovechan para elaborar diferentes
+productos y estudiar sus componentes naturales.
+</p>
+
+<h2>Precauciones</h2>
+<p>
+El aceite esencial de eucalipto no debe ingerirse,
+ya que puede ser tóxico. No se recomienda utilizarlo
+sin orientación profesional, especialmente en niños.
+</p>
+
+<h2>Conclusión</h2>
+<p>
+El eucalipto es una planta de gran importancia
+por sus características aromáticas y sus diferentes
+usos. Conocer sus propiedades permite comprender
+su valor en la medicina tradicional y en la elaboración
+de productos naturales.
+</p>
+
+<p>
+<strong>Crédito de fotografía:</strong>
+Forest & Kim Starr, Wikimedia Commons.
+Licencia CC BY 3.0.
+</p>
+
+</main>
+
+<footer>
+<p>Proyecto escolar: Plantas medicinales 🌿</p>
+</footer>
+
+</body>
+</html>
 <!DOCTYPE html>
 <html lang="es">
 <head>
